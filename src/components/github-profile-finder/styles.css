@@ -1,0 +1,255 @@
+:root {
+    --bg: #ffffff;
+    --surface: #f6fafb;
+    --surface-2: #e9f2f5;
+    --text: #1f2a33;
+    --muted: #61707a;
+    --accent: #0f9cff;
+    --accent-soft: rgba(15, 156, 255, 0.12);
+    --border: #d9e5eb;
+    --radius: 16px;
+}
+
+.github-profile-container {
+    margin: 24px auto;
+    width: min(92%, 960px);
+    padding: 24px;
+    border-radius: var(--radius);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    box-shadow: 0 10px 24px rgba(19, 42, 59, 0.09);
+}
+
+.github-profile-container.dark {
+    background: #131a26;
+    border-color: #293248;
+    box-shadow: 0 10px 24px rgba(5, 8, 14, 0.55);
+}
+
+.github-profile-container.dark .app-title,
+.github-profile-container.dark .app-subtitle,
+.github-profile-container.dark .name-container a,
+.github-profile-container.dark .name-container p,
+.github-profile-container.dark .profile-item .value,
+.github-profile-container.dark .profile-item .label,
+.github-profile-container.dark .user {
+    color: #ebf3ff;
+}
+
+.github-profile-container.dark .input-wrapper input {
+    background: #1f3246;
+    border-color: #3b5571;
+    color: #e8f1ff;
+}
+
+.github-profile-container.dark .input-wrapper button,
+.github-profile-container.dark .theme-toggle {
+    background: #1984ff;
+    color: #fff;
+}
+
+.github-profile-container.dark .user {
+    background: #1d2738;
+    border: 1px solid #324563;
+}
+
+.github-profile-container.dark .profile-item {
+    border: 1px solid #3a5473;
+    background: #1d2a41;
+}
+
+.github-profile-container.dark .name-container a:hover {
+    color: #8cc6ff;
+}
+
+.github-profile-container.dark .profile-info p:last-child {
+    color: #e7eaf3;
+}
+
+.app-title {
+    margin: 0 0 6px;
+    font-size: clamp(1.5rem, 2vw, 2.2rem);
+    letter-spacing: 0.02em;
+    text-align: center;
+    color: #0f4d86;
+}
+
+.app-subtitle {
+    margin: 0 0 18px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+.input-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin-bottom: 22px;
+}
+
+.input-wrapper input {
+    flex: 1 1 240px;
+    min-width: 180px;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: #fff;
+    color: var(--text);
+    font-size: 16px;
+    outline: none;
+}
+
+.input-wrapper input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.input-wrapper button {
+    padding: 11px 16px;
+    border: none;
+    border-radius: 10px;
+    background-color: var(--accent);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.theme-toggle {
+    min-width: 42px;
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    font-size: 1.1rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #ffffff;
+    color: #0f4d86;
+    font-weight: 700;
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 10px rgba(15, 156, 255, 0.18);
+}
+
+.theme-toggle:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 14px rgba(15, 156, 255, 0.30);
+}
+
+.input-wrapper button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 14px rgba(15, 156, 255, 0.28);
+}
+
+.user {
+    margin: 0 auto;
+    padding: 18px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    background: white;
+    max-width: 780px;
+}
+
+.user > div {
+    margin-bottom: 16px;
+}
+
+.avatar {
+    width: 160px;
+    height: 160px;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    border: 3px solid rgba(15, 156, 255, 0.2);
+    box-shadow: 0 10px 20px rgba(15, 156, 255, 0.21);
+    object-fit: cover;
+    transition: transform 0.2s ease;
+}
+
+.avatar:hover {
+    transform: scale(1.04);
+}
+
+.name-container {
+    display: grid;
+    place-items: center;
+    text-align: center;
+    row-gap: 8px;
+}
+
+.name-container a {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.name-container a:hover {
+    color: var(--accent);
+    text-decoration: underline;
+}
+
+.name-container p {
+    margin: 0;
+    font-size: 0.96rem;
+    color: var(--muted);
+}
+
+.profile-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+    text-align: center;
+    margin-top: 12px;
+}
+
+.profile-item {
+    border: 1px solid var(--accent-soft);
+    box-shadow: 0 4px 12px rgba(15, 156, 255, 0.13);
+    border-radius: 12px;
+    background: #ffffff;
+    padding: 14px;
+    transition: transform 0.18s ease, border-color 0.18s ease;
+}
+
+.profile-item:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+}
+
+.profile-item .label {
+    margin: 0;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+}
+
+.profile-item .value {
+    margin: 4px 0 0;
+    font-size: 1.22rem;
+    font-weight: 700;
+    color: var(--text);
+}
+
+
+@media (max-width: 680px) {
+    .github-profile-container {
+        padding: 14px;
+    }
+
+    .input-wrapper {
+        gap: 8px;
+    }
+
+    .input-wrapper button,
+    .input-wrapper input {
+        width: 100%;
+    }
+
+    .user {
+        padding: 14px;
+    }
+}
